@@ -1,6 +1,6 @@
 # Amable Sleep (antes Sleep Amable / RonquiNo) · app Android
 
-App Android de [Amable Sleep](https://gcalabro12.github.io/Amable-Sleep/) (by Práctica Integral): muestra la web dentro de la app y añade lo que una web no puede hacer:
+App Android de [Amable Sleep](https://amable-sleep.pages.dev/) (by Práctica Integral): muestra la web dentro de la app y añade lo que una web no puede hacer:
 
 - 🌙 Pone **«No molestar»** al empezar la noche y lo quita al terminar.
 - 📶 Apaga el wifi en Android 9 o anterior (desde Android 10 abre el panel del wifi).
@@ -9,4 +9,4 @@ App Android de [Amable Sleep](https://gcalabro12.github.io/Amable-Sleep/) (by Pr
 
 El modo avión no se puede activar desde ninguna app (Android lo prohíbe desde la versión 4.2).
 
-Descarga la última versión: https://github.com/GCalabro12/Amable-Sleep/releases/latest/download/SleepAmable.apk
+Descarga la última versión: https://github.com/GCalabro12/Amable-Sleep-Android/releases/latest/download/SleepAmable.apk

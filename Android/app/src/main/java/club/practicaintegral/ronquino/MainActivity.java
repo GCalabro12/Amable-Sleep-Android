@@ -44,14 +44,14 @@ import java.util.Arrays;
 import java.util.List;
 
 /**
- * App Android de Amable Sleep: muestra la web de siempre (https://gcalabro12.github.io/Amable-Sleep/) y añade
+ * App Android de Amable Sleep: muestra la web (https://amable-sleep.pages.dev/) y añade
  * lo que una web no puede hacer: poner y quitar «No molestar», apagar el wifi (Android 9 o anterior),
  * seguir escuchando / sonando con la pantalla apagada y que la musiquita de bienvenida suene sola.
  * La web sabe que está dentro de la app porque existe window.RonquiNoAndroid.
  */
 public class MainActivity extends Activity {
-    private static final String WEB = "https://gcalabro12.github.io/Amable-Sleep/";
-    private static final String HOST = "gcalabro12.github.io";
+    private static final String WEB = "https://amable-sleep.pages.dev/";
+    private static final String HOST = "amable-sleep.pages.dev";
     private static final int REQ_MIC = 1, REQ_ARCHIVO = 2, REQ_VOZ = 3, REQ_LOC = 5;
     private android.webkit.GeolocationPermissions.Callback locCb; private String locOrigen;
     private final Handler handler = new Handler(Looper.getMainLooper());
